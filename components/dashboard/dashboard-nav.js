@@ -21,6 +21,7 @@ export default function DashboardNav() {
     { href: "/dashboard/users", label: "Users", icon: User },
     { href: "/dashboard/products", label: "Products", icon: Package },
     { href: "/dashboard/orders", label: "Orders", icon: Package },
+    { href: "/admin/vendors", label: "Vendors", icon: User },
     { href: "/dashboard/settings", label: "Settings", icon: Settings },
   ]
 
